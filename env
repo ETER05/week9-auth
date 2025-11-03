@@ -1,0 +1,9 @@
+# konfigurasi server
+PORT=
+JWT_SECRET=
+
+# konfigurasi database
+DB_HOST=
+DB_USER=
+DB_PASSWORD=
+DB_NAME=books_db
