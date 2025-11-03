@@ -52,7 +52,7 @@ Import database `books_db.sql` dari folder database.
     npm start || npm run dev
     ```
 
-- Buat akun pada endpoint /auth/register kemudian masukkan username dan password pada body selanjutnya login pada endpoint /auth/login dengan paramater yang sama.
+- Buat akun pada endpoint /auth/register kemudian masukkan username dan password pada body selanjutnya login pada endpoint /auth/login dengan parameter yang sama.
 
     ```json
     {
